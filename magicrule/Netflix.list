@@ -1,0 +1,7 @@
+# Netflix: domains routed to Taiwan LXC for unlock
+# Policy is set in the config.
+netflix.com
+netflix.net
+nflxext.com
+nflximg.net
+nflxvideo.net
