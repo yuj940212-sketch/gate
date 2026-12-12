@@ -1,5 +1,6 @@
-# Telemetry bypass: WeChat/Douyin telemetry & log domains that must go DIRECT.
-# Blocking them makes WeChat/Douyin retry dozens of times per second (flood warning / lag).
+# Telemetry/app bypass: domains that must go DIRECT before ad-blocking.
+# WeChat/Douyin telemetry: blocking makes them retry dozens of times per second (flood/lag).
+# Gaode/Didi: ad-blocking lists block their log/static/functional domains, apps retry and open slowly.
 # Keep this rule BEFORE any ad-blocking rule-set. Policy is set in the config (DIRECT).
 DOMAIN-SUFFIX,aegis.qq.com
 DOMAIN-SUFFIX,analytics.snssdk.com
@@ -18,3 +19,11 @@ DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,rtlog.isnssdk.com
 DOMAIN-SUFFIX,i.isnssdk.com
 DOMAIN-SUFFIX,i16-tb.isnssdk.com
+
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,gaode.com
+DOMAIN-SUFFIX,amap.net
+DOMAIN-SUFFIX,amapauto.com
+DOMAIN-SUFFIX,xiaojukeji.com
+DOMAIN-SUFFIX,didiglobal.com
+DOMAIN-SUFFIX,diditaxi.com.cn
