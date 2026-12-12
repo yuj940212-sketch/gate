@@ -1,6 +1,6 @@
 # Telemetry/app bypass: domains that must go DIRECT before ad-blocking.
 # WeChat/Douyin telemetry: blocking makes them retry dozens of times per second (flood/lag).
-# Gaode/Didi: ad-blocking lists block their log/static/functional domains, apps retry and open slowly.
+# Gaode/Didi/Meituan/Xiaohongshu: ad-blocking lists block their log/static/httpdns/apm domains, apps retry and open slowly.
 # Keep this rule BEFORE any ad-blocking rule-set. Policy is set in the config (DIRECT).
 DOMAIN-SUFFIX,aegis.qq.com
 DOMAIN-SUFFIX,analytics.snssdk.com
@@ -27,3 +27,9 @@ DOMAIN-SUFFIX,amapauto.com
 DOMAIN-SUFFIX,xiaojukeji.com
 DOMAIN-SUFFIX,didiglobal.com
 DOMAIN-SUFFIX,diditaxi.com.cn
+DOMAIN-SUFFIX,meituan.com
+DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,xhscdn.com
