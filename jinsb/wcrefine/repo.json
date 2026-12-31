@@ -1,0 +1,17 @@
+{
+ "name": "WCRefine Lite",
+ "description": "WCRefine 轻量脚本源（适配 jinsb）：防撤回、去广告、头像圆角。",
+ "packages": [
+  {
+   "id": "com.qimiao.wcrefine.lite",
+   "name": "WCRefine Lite",
+   "version": "0.2.3",
+   "author": "君临 / WCRefine",
+   "description": "WCRefine 轻量版（jinsb 适配）：自动注册进 WCPluginsMgr 插件收纳，同时提供微信「设置」页入口与原生开关/滑块 UI，支持防撤回、朋友圈/小程序/视频号去广告、头像圆角。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.qimiao.wcrefine.lite-0.2.3.json",
+   "sha256": "c1280ea42af8aeef0f4f0e8dd66563142efb7bdf00cd1df6681b7da0432645c2"
+  }
+ ]
+}
