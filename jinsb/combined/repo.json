@@ -1,6 +1,6 @@
 {
  "name": "数学不学家已添加",
- "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、WCRefine Lite。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
+ "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、WCRefine Lite、抖音增强。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
  "packages": [
   {
    "id": "com.lober26.duobar.capsule",
@@ -133,6 +133,1734 @@
    "app": "com.tencent.xin",
    "file": "https://raw.githubusercontent.com/yuj940212-sketch/gate/main/jinsb/wcrefine/packages/com.qimiao.wcrefine.lite-0.2.3.json",
    "sha256": "c1280ea42af8aeef0f4f0e8dd66563142efb7bdf00cd1df6681b7da0432645c2"
+  },
+  {
+   "id": "com.math.douyin.enhance",
+   "name": "抖音增强",
+   "version": "0.3.0",
+   "author": "数学不学家",
+   "section": "Douyin",
+   "app": "com.ss.iphone.ugc.Aweme",
+   "description": "按 DyKit 配置截图 1:1 复刻设置结构的抖音增强（自用版），并解析加入 DYPassGuard 密码锁、DTempleSu 播放过滤与 CYGlass 液态玻璃。界面净化、侧边栏、液态玻璃、头像光圈、进度条常显、密码锁等已生效；Ins/X 样式、聊天隐私、主页装扮等待发现模式日志逐版定位。不含自动抢红包/福袋、作弊、秒过激励视频、查神秘人、无水印下载、自动续火花、伪装礼物等级。",
+   "prefs": [
+    {
+     "kind": "note",
+     "title": "Ins 样式专区"
+    },
+    {
+     "key": "insHome",
+     "title": "开启仿 Ins 首页",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "insPlayerLayout",
+     "title": "Ins播放页交互与布局",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "insPlayerTop",
+     "title": "Ins播放顶部风格",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "simplifyNotice",
+     "title": "简化视频提示声明",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "insShareTrigger",
+     "title": "Ins转发触发效果（0关 1触发抖音推荐视频）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "insShareCount",
+     "title": "显示Ins转发数量",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "insAvatarRing",
+     "title": "Ins头像光圈",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "insCommentStyle",
+     "title": "Ins风格评论区（仅首页）",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "insProfileSelf",
+     "title": "个人主页 Ins 风格",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "insProfileOther",
+     "title": "他人主页 Ins 风格",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "X 样式播放界面"
+    },
+    {
+     "key": "xPlayer",
+     "title": "启用 X 样式播放界面",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "xFollowStyle",
+     "title": "关注按钮样式（0右侧胶囊 1头像加号）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "xBottomGlass",
+     "title": "X底部互动液态（0关 1清透 2标准 3高斯）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "xAvatarAudioGlass",
+     "title": "头像与音频液态容器（0关 1头像 2音频 3头像+音频）",
+     "kind": "slider",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "xBottomIconStyle",
+     "title": "X底部互动图标（0默认 1圆润填充风）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "xNicknameIcon",
+     "title": "昵称右侧副图标样式（0关 1性别 2自定义）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "xAuthorHideCount",
+     "title": "X作者信息隐藏项数",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 5,
+     "step": 1
+    },
+    {
+     "key": "xShakeCollapse",
+     "title": "摇一摇控件收纳",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "Liquid Glass · 顶栏与底栏"
+    },
+    {
+     "key": "glassTopChannel",
+     "title": "顶部频道液态容器",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "glassTopSidebarSearch",
+     "title": "顶栏侧边栏与搜索液态容器",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "glassRightRail",
+     "title": "播放页右侧互动栏液态",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "tabBarStyle",
+     "title": "底栏样式（0原生底栏 1侧边栏）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "hideFloatingBadge",
+     "title": "隐藏悬浮栏角标",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "sideMarquee",
+     "title": "侧边跑马灯",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "iconCustom",
+     "title": "开启图标自定义",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "longPressAvatarSwitch",
+     "title": "长按头像快捷切换账号（0关 1标准 2清透）",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "sideIconStyle",
+     "title": "侧边栏图标风格（0默认 1Ins风格）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "sideSort",
+     "title": "侧边栏排序（0默认 1长按排序）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "sideDockDirection",
+     "title": "侧边栏停靠方向（0左 1右 2陀螺仪 3陀螺仪反向）",
+     "kind": "slider",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "sideStickEdge",
+     "title": "侧边栏贴边",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "sideAutoShrinkSeconds",
+     "title": "贴边自动收缩时间（秒）",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    {
+     "key": "sideCapsuleWidth",
+     "title": "侧边栏胶囊宽度（%）",
+     "kind": "slider",
+     "default": 100,
+     "min": 50,
+     "max": 150,
+     "step": 5
+    },
+    {
+     "key": "sideCapsuleLength",
+     "title": "侧边栏胶囊长度（%）",
+     "kind": "slider",
+     "default": 100,
+     "min": 50,
+     "max": 150,
+     "step": 5
+    },
+    {
+     "key": "sideSoloButton",
+     "title": "侧边栏独立按钮（0无 1头像 2搜索）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "sideSoloPosition",
+     "title": "侧边栏独立按钮位置（0上方 1下方）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "sideSoloSearch",
+     "title": "侧栏独立搜索按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "sideHideControls",
+     "title": "开启隐藏侧边栏控件",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideSideHome",
+     "title": "隐藏侧边栏「首页」",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideSideFriends",
+     "title": "隐藏侧边栏「朋友/Reels」",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideSideShoot",
+     "title": "隐藏侧边栏「拍摄」",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideSideMessages",
+     "title": "隐藏侧边栏「消息」",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideSideAvatar",
+     "title": "隐藏侧边栏「我的头像」",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "kind": "note",
+     "title": "Liquid Glass · 页面弹窗与直播预览（0关 1标准 2清透）"
+    },
+    {
+     "key": "popupMaterial",
+     "title": "提示弹窗材质（0高斯 1纯色 2标准 3清透）",
+     "kind": "slider",
+     "default": 3,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "pauseMaterial",
+     "title": "暂停材质液态",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "danmakuIconGlass",
+     "title": "弹幕图标液态",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "recommendTipGlass",
+     "title": "推荐提示液态",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "listenGlass",
+     "title": "听抖音液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "imageDetailGlass",
+     "title": "图片详情页液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "longPressSpeedGlass",
+     "title": "长按倍速液态",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "longPressMenuGlass",
+     "title": "视频长按菜单液态",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "tipInfoGlass",
+     "title": "提示信息液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "messageNoticeGlass",
+     "title": "消息通知液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "liveEnterGlass",
+     "title": "「点击进入直播间」液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "noticeCornerPercent",
+     "title": "通知圆角（%）",
+     "kind": "slider",
+     "default": 14,
+     "min": 0,
+     "max": 50,
+     "step": 1
+    },
+    {
+     "key": "liveOutsideCountGlass",
+     "title": "直播外液态显示实时人数",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "liveOutsideDurationGlass",
+     "title": "直播外液态显示已开播时长",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "Liquid Glass · 评论与聊天（0关 1标准 2清透）"
+    },
+    {
+     "key": "commentCorner",
+     "title": "评论区圆角（pt）",
+     "kind": "slider",
+     "default": 13,
+     "min": 0,
+     "max": 30,
+     "step": 1
+    },
+    {
+     "key": "sharePanelGlass",
+     "title": "分享面板液态玻璃",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "chatPageGlass",
+     "title": "聊天页液态玻璃",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "chatLongPressGlass",
+     "title": "聊天长按与表情面板液态",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "unreadTipGlass",
+     "title": "右上角未读提示液态",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "chatBubbleGlass",
+     "title": "聊天消息液态气泡",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "shareEmojiGlass",
+     "title": "分享视频推荐表情液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "shareLocationGlass",
+     "title": "分享视频位置液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "shareSameGlass",
+     "title": "分享视频拍同款液态玻璃",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "shareContainerGlass",
+     "title": "分享视频液态容器",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "shareReplyGlass",
+     "title": "分享视频回复输入框液态",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "commentInputGlass",
+     "title": "评论输入框与表情栏液态",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "danmakuInputGlass",
+     "title": "发送弹幕输入框液态",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "commentWallpaper",
+     "title": "评论区自定义壁纸（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "recommendEmojiCorner",
+     "title": "推荐表情液态圆角（pt）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "key": "chatShareCardCorner",
+     "title": "聊天分享视频卡片圆角（%）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 50,
+     "step": 1
+    },
+    {
+     "key": "commentGlass",
+     "title": "评论区液态玻璃（0关 1标准 2清透 3自定 4高斯）",
+     "kind": "slider",
+     "default": 3,
+     "min": 0,
+     "max": 4,
+     "step": 1
+    },
+    {
+     "key": "commentAppearance",
+     "title": "评论区外观（0跟随系统 1浅色 2深色）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "commentOpacity",
+     "title": "评论区自定义透明度（%）",
+     "kind": "slider",
+     "default": 25,
+     "min": 0,
+     "max": 100,
+     "step": 5
+    },
+    {
+     "kind": "note",
+     "title": "DySkin 装扮"
+    },
+    {
+     "key": "msgHideQuickEntry",
+     "title": "隐藏快捷入口图标（消息页）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "msgTopCard",
+     "title": "消息列表顶部卡片与预览（0默认 1手账全看板）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "msgListStyle",
+     "title": "消息列表样式（0默认 1经典列表分组）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "msgCardWorkshop",
+     "title": "消息页卡片工坊（0默认 1自定义卡片）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "chatSkin",
+     "title": "开启聊天页液态装扮",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "chatSkinStyle",
+     "title": "聊天对话装扮（0默认 1液态玻璃双侧对话）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "profileSkinSelf",
+     "title": "开启我的主页装扮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideQuickEntrySelf",
+     "title": "隐藏快捷入口图标（我的主页）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "profileSkinOther",
+     "title": "开启他人主页装扮",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "profileSkinOtherStyle",
+     "title": "他人主页装扮风格（0默认 1玻璃档案卡）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "播放页增强"
+    },
+    {
+     "key": "autoPlayNext",
+     "title": "自动连播",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "pauseAfterPlay",
+     "title": "视频播完自动暂停",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "defaultSpeed",
+     "title": "默认视频播放倍速锁定（10=1.0x）",
+     "kind": "slider",
+     "default": 10,
+     "min": 5,
+     "max": 30,
+     "step": 1
+    },
+    {
+     "key": "longPressSpeed",
+     "title": "默认长按加速倍速（10=1.0x）",
+     "kind": "slider",
+     "default": 20,
+     "min": 10,
+     "max": 40,
+     "step": 1
+    },
+    {
+     "key": "swipeSpeed",
+     "title": "上下控制倍速",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "improveQuality",
+     "title": "提高视频画质",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "disableHDR",
+     "title": "全局禁用 HDR",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "fullscreenButton",
+     "title": "全屏观看按钮（0显示 1隐藏 2移除）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "fullscreenPlay",
+     "title": "全屏播放",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "fullscreenMode",
+     "title": "全屏播放模式（0普通 1Ins）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "fullscreenBlur",
+     "title": "全屏模糊",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "blockSeekDim",
+     "title": "屏蔽拖动进度条变暗遮罩",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "fullscreenCommentBehavior",
+     "title": "全屏打开评论区行为（0默认 1保持视频全屏）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "ambientBlur",
+     "title": "留黑氛围模糊",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "progressDisplay",
+     "title": "进度条显示（0显示 1隐藏 2移除）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "progressAlwaysShow",
+     "title": "进度条常显",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "progressElapsedOnly",
+     "title": "进度条只显示已播时长",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "durationDisplay",
+     "title": "显示视频时长（0关 1两端 2单侧）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "durationFontSize",
+     "title": "时长数字字号（pt）",
+     "kind": "slider",
+     "default": 11,
+     "min": 8,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "key": "doubleTapMode",
+     "title": "屏幕区域双击模式（0关 1左右分屏 2上下分屏）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "doubleTapLeft",
+     "title": "双击左侧区域（0无 1点赞 2评论）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "hideTabBar",
+     "title": "全屏隐藏底栏（底栏样式为原生时）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "直播间工具"
+    },
+    {
+     "key": "blockAutoEnterLive",
+     "title": "禁止推荐流自动进直播间",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideLiveRotateIcon",
+     "title": "隐藏直播预览旋转方向图标",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideLiveCompanion",
+     "title": "隐藏直播伴侣提示",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideLiveSquare",
+     "title": "隐藏直播广场",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideLiveClose",
+     "title": "隐藏关闭按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideLiveLandscape",
+     "title": "隐藏横屏按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideCastButton",
+     "title": "隐藏投屏按钮",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideLiveExitClear",
+     "title": "隐藏退出清屏按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideGiftMuseum",
+     "title": "隐藏礼物展馆",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideLiveHotList",
+     "title": "隐藏直播热榜",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideRedPacketFloat",
+     "title": "隐藏红包悬浮",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideLiveSong",
+     "title": "隐藏直播点歌",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideLiveShopping",
+     "title": "隐藏带货推广",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "hideGiftChallenge",
+     "title": "隐藏礼物挑战",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideLikeAnimation",
+     "title": "隐藏点赞动画",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideEnterEffect",
+     "title": "隐藏进场特效",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "liveRealCount",
+     "title": "直播间实时人数",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "liveDuration",
+     "title": "直播间内显示已开播时长",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "liveDurationPosition",
+     "title": "开播时长显示位置（0默认 1吸附悬浮菜单下方）",
+     "kind": "slider",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "liveDataAnalysis",
+     "title": "直播数据分析",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "pkProgress",
+     "title": "PK 实时进度条",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cohostCount",
+     "title": "连线主播人数",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "liveGuestIdentity",
+     "title": "直播身份（游客/隐身进房）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "exitOnLiveEnd",
+     "title": "关播自动退出软件（防亮屏）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "liveTimerClose",
+     "title": "直播定时关闭（分钟，0关）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 180,
+     "step": 5
+    },
+    {
+     "key": "liveQuality",
+     "title": "默认直播画质（0自动）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "liveTimerDanmaku",
+     "title": "直播定时弹幕",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "增强工具"
+    },
+    {
+     "key": "profileCoverTimeSelf",
+     "title": "本人主页封面显示时间与属地",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "profileCoverTimeOther",
+     "title": "他人主页封面显示时间与属地",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "commentColorModify",
+     "title": "评论颜色修改",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "profileDefaultWorks",
+     "title": "进他人主页默认作品栏",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "entertainment",
+     "title": "开启娱乐功能",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "tts",
+     "title": "文字转语音",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "voicePack",
+     "title": "聊天发送语音包",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "voiceForward",
+     "title": "长按聊天语音转发",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "voiceSave",
+     "title": "长按聊天语音保存",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "voiceEmoji",
+     "title": "发送语音表情",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "sparkCustom",
+     "title": "聊天火花本地自定义",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "starQuery",
+     "title": "星牌查询",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "consumeLevelCapsule",
+     "title": "主页显示消费等级胶囊",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "fakeProfile",
+     "title": "启用伪装主页",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "localProfileCustom",
+     "title": "本地主页自定义",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "batchClean",
+     "title": "列表批量清理",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "toastEnabled",
+     "title": "启用 Toast 提示显示",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "commentNicknameColor",
+     "title": "评论用户昵称颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "authorNicknameColor",
+     "title": "作者昵称颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "descColor",
+     "title": "视频简介颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "chatOtherColor",
+     "title": "聊天对方字体颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "chatSelfColor",
+     "title": "聊天自己字体颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "idTimeIpColor",
+     "title": "抖音号/时间/IP颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "globalColorful",
+     "title": "全局炫彩改色",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "textReadability",
+     "title": "文字可读性增强（0关闭 1柔和阴影 2清晰描边）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "practicalEnhance",
+     "title": "开启实用与拍摄增强",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "twoFingerPanel",
+     "title": "双指呼出插件面板",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "shootEnhance",
+     "title": "拍摄增强（延长录制时长）",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "touchRecord",
+     "title": "开启触摸录制",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "coldStartCleanCache",
+     "title": "冷启动自动清理缓存",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "floatingTool",
+     "title": "悬浮增强快捷工具",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "friendSharePush",
+     "title": "开启好友私信分享直推",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "autoPullFeed",
+     "title": "启动自动拉取推流",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "appearanceColor",
+     "title": "开启外观与字体配色",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "launchPage",
+     "title": "启动页（0首页 1朋友 2消息 3我）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "numberUnitStyle",
+     "title": "数字单位样式（0原版 1万/亿）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "progressStyle",
+     "title": "视频进度条样式（0原生 1自定义）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "fontStyle",
+     "title": "字体管理（0系统默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "tagColor",
+     "title": "文案 @/# 标签改色（#77C5FD）",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "commentTextColor",
+     "title": "评论正文颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "key": "commentTimeColor",
+     "title": "评论时间颜色（0默认）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "媒体工具"
+    },
+    {
+     "key": "sendOriginalImage",
+     "title": "发图自动勾选原图",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "kind": "note",
+     "title": "聊天与隐私"
+    },
+    {
+     "key": "disableHotUpdate",
+     "title": "禁用抖音热更新",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "disableBrowseUpload",
+     "title": "禁用作品浏览记录上传",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "disableVisitorUpload",
+     "title": "禁用访客记录上传",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "blockLiveActivity",
+     "title": "屏蔽灵动岛抖音播放信息",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "blockReadReceipt",
+     "title": "屏蔽聊天已读",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "blockTypingReport",
+     "title": "屏蔽输入状态上报",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "voiceToText",
+     "title": "聊天语音自动转文字",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "chatTimeLabel",
+     "title": "聊天时间标签",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "msgAntiRevoke",
+     "title": "消息防撤回",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "oneKeyRead",
+     "title": "一键消息已读",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "readAllNotices",
+     "title": "同时已读互动与系统通知",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "specialFollowMonitor",
+     "title": "特别关注动态监控",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "friendBigAvatar",
+     "title": "好友大头像（0显示 1隐藏 2移除）",
+     "kind": "slider",
+     "default": 2,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "interactMessages",
+     "title": "互动消息（0显示 1隐藏 2移除）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "key": "removeInputPlayButton",
+     "title": "移除输入框左侧玩法按钮",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "removeEmojiTip",
+     "title": "移除表情提示",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "morePanelNoPhotos",
+     "title": "点击更多面板不弹出本地照片",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideInputVoiceButton",
+     "title": "隐藏输入框语音按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideInputEmojiButton",
+     "title": "隐藏输入框表情按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "hideInputPlusButton",
+     "title": "隐藏输入框加号按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "removeBackButton",
+     "title": "移除返回按钮",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "removeUnreadBadge",
+     "title": "移除未读数字显示",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "密码锁（DYPassGuard 解析加入）"
+    },
+    {
+     "key": "passGuardEnabled",
+     "title": "开启抖音密码锁",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "passGuardPin",
+     "title": "密码锁 PIN（4位数字，0=未设置）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 9999,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "先设 PIN 再开锁。忘记密码时在 jinsb 里关掉上面的开关即可解锁。"
+    },
+    {
+     "key": "passGuardOnForeground",
+     "title": "回前台重新锁定",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "passGuardBlurCover",
+     "title": "切后台模糊遮罩",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "kind": "note",
+     "title": "DTempleSu 解析加入"
+    },
+    {
+     "key": "playbackFilterAds",
+     "title": "播放过滤广告卡片",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "playbackFilterLive",
+     "title": "播放过滤直播卡片",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "playbackLowLikesMin",
+     "title": "低赞过滤阈值（0关）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 100000,
+     "step": 100
+    },
+    {
+     "key": "playbackAutoplay",
+     "title": "播放自动连播（同自动连播）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "pinchGuard",
+     "title": "双指缩放防误触",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "topbarCleaner",
+     "title": "顶栏净化",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "topbarHideRedDot",
+     "title": "顶栏隐藏红点",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "recallGuard",
+     "title": "消息防撤回（DTempleSu）",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "recallShowToast",
+     "title": "防撤回提示",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "confirmLike",
+     "title": "点赞二次确认",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "confirmFollow",
+     "title": "关注二次确认",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "confirmCollect",
+     "title": "收藏二次确认",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "videoMeta",
+     "title": "显示视频元信息",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "jokerRestore",
+     "title": "主页装扮自动恢复",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "aiProvider",
+     "title": "AI 分析服务（0关 1GPT 2Gemini 3DeepSeek）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "key": "aiTemplate",
+     "title": "AI 分析模板（0事实核查 1学习笔记 2爆款拆解）",
+     "kind": "slider",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "kind": "note",
+     "title": "AI 分析需要自备 API Key，脚本版网络请求待下一版接入，先建设置。"
+    },
+    {
+     "kind": "note",
+     "title": "CYGlass 解析加入"
+    },
+    {
+     "key": "cyAuthorGlass",
+     "title": "作者页液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyChatBubbleGlass",
+     "title": "聊天泡泡液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyCommentGlass",
+     "title": "评论区液态玻璃（CYGlass）",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyDockGlass",
+     "title": "底栏液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyVisitorGlass",
+     "title": "访客页液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cySearchGlass",
+     "title": "搜索页液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyInboxGlass",
+     "title": "消息通知液态玻璃",
+     "kind": "switch",
+     "default": true
+    },
+    {
+     "key": "cyAvatarStory",
+     "title": "头像故事圈",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "cyWallpaper",
+     "title": "主页壁纸",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "key": "cyProfilePin",
+     "title": "主页置顶作品玻璃卡",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "调试"
+    },
+    {
+     "key": "discoveryLog",
+     "title": "发现模式（记录界面元素）",
+     "kind": "switch",
+     "default": false
+    },
+    {
+     "kind": "note",
+     "title": "开启后在抖音各页面停留几秒，日志会打出界面元素；把日志发给作者，下一版精准定位 Ins/X 样式、聊天隐私、主页装扮等功能。用完记得关。"
+    },
+    {
+     "key": "sweepSeconds",
+     "title": "扫描间隔（秒）",
+     "kind": "slider",
+     "default": 1.5,
+     "min": 0.5,
+     "max": 5,
+     "step": 0.5
+    }
+   ],
+   "script": "// 抖音增强 v0.2.0 for jinsb (com.ss.iphone.ugc.Aweme)\n// 按 DyKit 配置截图 1:1 建立设置结构；可通用实现的功能直接生效，\n// 依赖抖音内部类名的功能（Ins/X 样式、聊天隐私、主页装扮等）先建设置，\n// 开启「发现模式」把日志发给作者后逐版精准定位实现。\n'use strict';\n\nconst VERSION = '0.3.0';\nconst TAG = '[DyEnhance]';\nconst TAG_BASE = 982000;\nconst TAG_SIDEBAR = TAG_BASE + 100;\nconst TAG_GLASS = TAG_BASE + 200;\nconst TAG_RING = TAG_BASE + 201;\n\n// 默认值由打包脚本按截图开关状态生成注入\nconst DEFAULTS = {\"insHome\": false, \"insPlayerLayout\": false, \"insPlayerTop\": false, \"simplifyNotice\": true, \"insShareTrigger\": 1, \"insShareCount\": true, \"insAvatarRing\": true, \"insCommentStyle\": true, \"insProfileSelf\": false, \"insProfileOther\": false, \"xPlayer\": true, \"xFollowStyle\": 1, \"xBottomGlass\": 0, \"xAvatarAudioGlass\": 3, \"xBottomIconStyle\": 1, \"xNicknameIcon\": 1, \"xAuthorHideCount\": 1, \"xShakeCollapse\": false, \"glassTopChannel\": false, \"glassTopSidebarSearch\": false, \"glassRightRail\": false, \"tabBarStyle\": 1, \"hideFloatingBadge\": false, \"sideMarquee\": false, \"iconCustom\": false, \"longPressAvatarSwitch\": 2, \"sideIconStyle\": 1, \"sideSort\": 1, \"sideDockDirection\": 3, \"sideStickEdge\": true, \"sideAutoShrinkSeconds\": 2, \"sideCapsuleWidth\": 100, \"sideCapsuleLength\": 100, \"sideSoloButton\": 1, \"sideSoloPosition\": 1, \"sideSoloSearch\": false, \"sideHideControls\": true, \"hideSideHome\": false, \"hideSideFriends\": true, \"hideSideShoot\": false, \"hideSideMessages\": false, \"hideSideAvatar\": true, \"popupMaterial\": 3, \"pauseMaterial\": 2, \"danmakuIconGlass\": 0, \"recommendTipGlass\": 2, \"listenGlass\": 2, \"imageDetailGlass\": 2, \"longPressSpeedGlass\": 2, \"longPressMenuGlass\": 1, \"tipInfoGlass\": 2, \"messageNoticeGlass\": 2, \"liveEnterGlass\": 2, \"noticeCornerPercent\": 14, \"liveOutsideCountGlass\": 2, \"liveOutsideDurationGlass\": 2, \"commentCorner\": 13, \"sharePanelGlass\": 1, \"chatPageGlass\": 0, \"chatLongPressGlass\": 0, \"unreadTipGlass\": 0, \"chatBubbleGlass\": 0, \"shareEmojiGlass\": 2, \"shareLocationGlass\": 2, \"shareSameGlass\": 2, \"shareContainerGlass\": 2, \"shareReplyGlass\": 0, \"commentInputGlass\": 2, \"danmakuInputGlass\": 2, \"commentWallpaper\": 0, \"recommendEmojiCorner\": 0, \"chatShareCardCorner\": 0, \"commentGlass\": 3, \"commentAppearance\": 0, \"commentOpacity\": 25, \"msgHideQuickEntry\": false, \"msgTopCard\": 1, \"msgListStyle\": 1, \"msgCardWorkshop\": 1, \"chatSkin\": true, \"chatSkinStyle\": 1, \"profileSkinSelf\": false, \"hideQuickEntrySelf\": false, \"profileSkinOther\": true, \"profileSkinOtherStyle\": 1, \"autoPlayNext\": false, \"pauseAfterPlay\": false, \"defaultSpeed\": 10, \"longPressSpeed\": 20, \"swipeSpeed\": false, \"improveQuality\": true, \"disableHDR\": true, \"fullscreenButton\": 1, \"fullscreenPlay\": true, \"fullscreenMode\": 0, \"fullscreenBlur\": false, \"blockSeekDim\": true, \"fullscreenCommentBehavior\": 1, \"ambientBlur\": false, \"progressDisplay\": 0, \"progressAlwaysShow\": true, \"progressElapsedOnly\": false, \"durationDisplay\": 1, \"durationFontSize\": 11, \"doubleTapMode\": 1, \"doubleTapLeft\": 1, \"hideTabBar\": false, \"blockAutoEnterLive\": false, \"hideLiveRotateIcon\": false, \"hideLiveCompanion\": true, \"hideLiveSquare\": true, \"hideLiveClose\": false, \"hideLiveLandscape\": false, \"hideCastButton\": true, \"hideLiveExitClear\": false, \"hideGiftMuseum\": true, \"hideLiveHotList\": true, \"hideRedPacketFloat\": true, \"hideLiveSong\": false, \"hideLiveShopping\": true, \"hideGiftChallenge\": false, \"hideLikeAnimation\": false, \"hideEnterEffect\": true, \"liveRealCount\": true, \"liveDuration\": true, \"liveDurationPosition\": 1, \"liveDataAnalysis\": true, \"pkProgress\": true, \"cohostCount\": true, \"liveGuestIdentity\": false, \"exitOnLiveEnd\": false, \"liveTimerClose\": 0, \"liveQuality\": 0, \"liveTimerDanmaku\": false, \"profileCoverTimeSelf\": true, \"profileCoverTimeOther\": true, \"commentColorModify\": false, \"profileDefaultWorks\": true, \"entertainment\": true, \"tts\": false, \"voicePack\": false, \"voiceForward\": false, \"voiceSave\": false, \"voiceEmoji\": false, \"sparkCustom\": false, \"starQuery\": true, \"consumeLevelCapsule\": true, \"fakeProfile\": false, \"localProfileCustom\": false, \"batchClean\": false, \"toastEnabled\": true, \"commentNicknameColor\": 0, \"authorNicknameColor\": 0, \"descColor\": 0, \"chatOtherColor\": 0, \"chatSelfColor\": 0, \"idTimeIpColor\": 0, \"globalColorful\": false, \"textReadability\": 0, \"practicalEnhance\": true, \"twoFingerPanel\": true, \"shootEnhance\": true, \"touchRecord\": false, \"coldStartCleanCache\": true, \"floatingTool\": false, \"friendSharePush\": true, \"autoPullFeed\": true, \"appearanceColor\": true, \"launchPage\": 0, \"numberUnitStyle\": 0, \"progressStyle\": 0, \"fontStyle\": 0, \"tagColor\": true, \"commentTextColor\": 0, \"commentTimeColor\": 0, \"sendOriginalImage\": true, \"disableHotUpdate\": true, \"disableBrowseUpload\": true, \"disableVisitorUpload\": true, \"blockLiveActivity\": true, \"blockReadReceipt\": true, \"blockTypingReport\": true, \"voiceToText\": true, \"chatTimeLabel\": true, \"msgAntiRevoke\": true, \"oneKeyRead\": true, \"readAllNotices\": true, \"specialFollowMonitor\": true, \"friendBigAvatar\": 2, \"interactMessages\": 0, \"removeInputPlayButton\": true, \"removeEmojiTip\": false, \"morePanelNoPhotos\": false, \"hideInputVoiceButton\": false, \"hideInputEmojiButton\": false, \"hideInputPlusButton\": false, \"removeBackButton\": false, \"removeUnreadBadge\": false, \"passGuardEnabled\": false, \"passGuardPin\": 0, \"passGuardOnForeground\": true, \"passGuardBlurCover\": true, \"playbackFilterAds\": true, \"playbackFilterLive\": true, \"playbackLowLikesMin\": 0, \"playbackAutoplay\": false, \"pinchGuard\": false, \"topbarCleaner\": true, \"topbarHideRedDot\": true, \"recallGuard\": true, \"recallShowToast\": true, \"confirmLike\": false, \"confirmFollow\": false, \"confirmCollect\": false, \"videoMeta\": true, \"jokerRestore\": false, \"aiProvider\": 0, \"aiTemplate\": 0, \"cyAuthorGlass\": true, \"cyChatBubbleGlass\": true, \"cyCommentGlass\": true, \"cyDockGlass\": true, \"cyVisitorGlass\": true, \"cySearchGlass\": true, \"cyInboxGlass\": true, \"cyAvatarStory\": false, \"cyWallpaper\": false, \"cyProfilePin\": false, \"discoveryLog\": false, \"sweepSeconds\": 1.5};\n\n// ---------- 文字/无障碍标签匹配隐藏 ----------\nconst HIDE_RULES = [\n  { key: 'hideLiveCompanion', keywords: ['直播伴侣'] },\n  { key: 'hideLiveSquare', keywords: ['直播广场'] },\n  { key: 'hideGiftMuseum', keywords: ['礼物展馆'] },\n  { key: 'hideLiveHotList', keywords: ['直播热榜'] },\n  { key: 'hideLiveShopping', keywords: ['带货推广'] },\n  { key: 'hideLiveSong', keywords: ['直播点歌'] },\n  { key: 'hideGiftChallenge', keywords: ['礼物挑战'] },\n  { key: 'hideCastButton', keywords: ['投屏'], a11yOnly: true, smallOnly: true },\n  { key: 'hideRedPacketFloat', keywords: ['红包'], a11yOnly: true, smallOnly: true },\n  { key: 'hideLiveClose', keywords: ['关闭'], a11yOnly: true, smallOnly: true },\n  { key: 'hideLiveLandscape', keywords: ['横屏'], a11yOnly: true, smallOnly: true },\n  { key: 'hideLiveExitClear', keywords: ['退出清屏', '清屏'], a11yOnly: true, smallOnly: true },\n  { key: 'hideLiveRotateIcon', keywords: ['旋转'], a11yOnly: true, smallOnly: true },\n  { key: 'simplifyNotice', keywords: ['声明'], maxTextLen: 24 },\n  { key: 'removeInputPlayButton', keywords: ['玩法'], a11yOnly: true, smallOnly: true },\n  { key: 'removeEmojiTip', keywords: ['表情提示'] },\n  { key: 'hideInputVoiceButton', keywords: ['语音'], a11yOnly: true, smallOnly: true },\n  { key: 'hideInputEmojiButton', keywords: ['表情'], a11yOnly: true, smallOnly: true },\n  { key: 'hideInputPlusButton', keywords: ['加号'], a11yOnly: true, smallOnly: true },\n  { key: 'removeBackButton', keywords: ['返回'], a11yOnly: true, smallOnly: true }\n];\n\n// ---------- 按类名隐藏 ----------\nconst CLASS_HIDE_RULES = [\n  { key: 'removeUnreadBadge', pattern: /Badge/ },\n  { key: 'hideFloatingBadge', pattern: /Badge/ }\n];\n\n// ---------- 液态玻璃：类名关键词 -> 模式设置 ----------\n// 模式值：0关 1标准 2清透 3自定/高斯（各设置项映射见打包脚本标题）\nconst GLASS_RULES = [\n  { key: 'commentGlass', pattern: /Comment/, minH: 180 },\n  { key: 'sharePanelGlass', pattern: /Share/, minH: 120 },\n  { key: 'popupMaterial', pattern: /Toast|Popup|HUD|Alert/, minH: 40 },\n  { key: 'pauseMaterial', pattern: /Pause/, minH: 40 },\n  { key: 'chatPageGlass', pattern: /Chat|Conversation/, minH: 200 },\n  { key: 'chatBubbleGlass', pattern: /Bubble/, minH: 24 },\n  { key: 'glassRightRail', pattern: /RightRail|Interact.*Bar|ActionBar/, minH: 120 },\n  { key: 'glassTopChannel', pattern: /Channel.*Bar|TopTab|Navi.*Bar/, minH: 30 },\n  { key: 'danmakuInputGlass', pattern: /Danmaku.*Input|Barrage.*Input/, minH: 30 },\n  { key: 'commentInputGlass', pattern: /Comment.*Input|Input.*Bar/, minH: 30 },\n  // CYGlass 解析加入\n  { key: 'cyAuthorGlass', pattern: /Author|Profile/, minH: 120, mode: 2 },\n  { key: 'cyChatBubbleGlass', pattern: /Bubble/, minH: 24, mode: 2 },\n  { key: 'cyCommentGlass', pattern: /Comment/, minH: 180, mode: 2 },\n  { key: 'cyDockGlass', pattern: /Dock|BottomBar/, minH: 40, mode: 2 },\n  { key: 'cyVisitorGlass', pattern: /Visitor/, minH: 60, mode: 2 },\n  { key: 'cySearchGlass', pattern: /Search/, minH: 60, mode: 2 },\n  { key: 'cyInboxGlass', pattern: /Inbox|Notice|Notification/, minH: 60, mode: 2 }\n];\n\n// ---------- 圆角 ----------\nconst RADIUS_RULES = [\n  { key: 'commentCorner', pattern: /Comment/, minH: 180, unit: 'pt' },\n  { key: 'noticeCornerPercent', pattern: /Toast|Notice|Popup/, minH: 30, unit: 'percent' },\n  { key: 'chatShareCardCorner', pattern: /Share.*Card|Card.*Share/, minH: 40, unit: 'percent' }\n];\n\nlet enabled = true;\nlet state = Object.assign({}, DEFAULTS);\nconst hiddenByRule = {};\nlet lastDiscoveryAt = 0;\nlet sweepCount = 0;\nlet sidebarView = null;\nlet sidebarBuiltFor = '';\nlet sidebarLastTouch = Date.now();\nlet cacheCleaned = false;\n\nfunction optional(obj, method) {\n  try { return obj && obj[method](); } catch (_) { return null; }\n}\n\nfunction readPrefs() {\n  for (const k of Object.keys(DEFAULTS)) {\n    try {\n      const v = pref(k);\n      state[k] = (v === undefined || v === null) ? DEFAULTS[k] : v;\n    } catch (_) { state[k] = DEFAULTS[k]; }\n  }\n  state.sweepSeconds = Math.min(5, Math.max(0.5, Number(state.sweepSeconds) || 1.5));\n}\n\nfunction className(view) {\n  try { return String(view).split(':')[0].replace(/^</, ''); } catch (_) { return ''; }\n}\n\nfunction keyWindow() {\n  try { return optional(cls('UIApplication').sharedApplication(), 'keyWindow'); }\n  catch (_) { return null; }\n}\n\nfunction boundsOf(view) {\n  const b = optional(view, 'bounds');\n  return (b && b.length >= 4) ? b : [0, 0, 0, 0];\n}\n\nfunction viewText(view, name) {\n  let text = null, a11y = null;\n  if (/Label|TextView|TextField/.test(name)) {\n    text = optional(view, 'text');\n  } else if (/Button/.test(name)) {\n    text = optional(view, 'currentTitle');\n    a11y = optional(view, 'accessibilityLabel');\n  } else {\n    a11y = optional(view, 'accessibilityLabel');\n  }\n  return {\n    text: (typeof text === 'string' && text) ? text : null,\n    a11y: (typeof a11y === 'string' && a11y) ? a11y : null\n  };\n}\n\nfunction matchRule(rule, text, a11y) {\n  const candidates = [];\n  if (!rule.a11yOnly && text) candidates.push(text);\n  if (a11y) candidates.push(a11y);\n  for (const c of candidates) {\n    if (rule.maxTextLen && c.length > rule.maxTextLen) continue;\n    for (const kw of rule.keywords) if (c.indexOf(kw) !== -1) return true;\n  }\n  return false;\n}\n\nfunction hideTarget(view, screenW, screenH) {\n  let target = view;\n  for (let i = 0; i < 4; i++) {\n    const parent = optional(target, 'superview');\n    if (!parent) break;\n    const b = boundsOf(parent);\n    if (b[3] <= 0 || b[3] > 130) break;\n    if (b[2] > screenW * 0.92 && b[3] > 60) break;\n    if (b[3] > screenH * 0.5) break;\n    target = parent;\n  }\n  return target;\n}\n\nfunction recordHidden(ruleKey, view) {\n  if (!hiddenByRule[ruleKey]) hiddenByRule[ruleKey] = [];\n  if (!hiddenByRule[ruleKey].includes(view)) hiddenByRule[ruleKey].push(view);\n}\n\nfunction restoreRule(ruleKey) {\n  for (const v of (hiddenByRule[ruleKey] || [])) {\n    try { v.setHidden_(false); } catch (_) {}\n  }\n  hiddenByRule[ruleKey] = [];\n}\n\nfunction restoreAll() {\n  for (const k of Object.keys(hiddenByRule)) restoreRule(k);\n  removeSidebar();\n}\n\n// ---------- 液态玻璃 ----------\nfunction blurStyleForMode(mode) {\n  // UIBlurEffectStyle: 7=systemThinMaterial, 8=systemMaterial, 9=systemThickMaterial\n  if (mode === 2) return 7;        // 清透\n  if (mode === 1) return 8;        // 标准\n  return 9;                        // 高斯/自定\n}\n\nfunction applyGlass(view, mode) {\n  try {\n    if (Number(optional(view, 'tag')) === TAG_GLASS) return;\n    const subs = optional(view, 'subviews');\n    if (subs) {\n      for (const s of subs) {\n        if (Number(optional(s, 'tag')) === TAG_GLASS) return; // 已加过\n      }\n    }\n    const b = boundsOf(view);\n    if (b[2] < 80 || b[3] < 24) return;\n    const effect = cls('UIBlurEffect').effectWithStyle_(blurStyleForMode(mode));\n    const blur = cls('UIVisualEffectView').alloc().initWithEffect_(effect);\n    blur.setFrame_([0, 0, b[2], b[3]]);\n    blur.setAutoresizingMask_(18); // flexible width + height\n    blur.setUserInteractionEnabled_(false);\n    blur.setTag_(TAG_GLASS);\n    let alpha = mode === 2 ? 0.75 : (mode === 1 ? 0.9 : 1);\n    if (state.commentGlass === 3) {\n      alpha = Math.min(1, Math.max(0.2, Number(state.commentOpacity || 25) / 100 + 0.45));\n    }\n    blur.setAlpha_(alpha);\n    view.insertSubview_atIndex_(blur, 0);\n    const layer = optional(view, 'layer');\n    if (layer) {\n      layer.setCornerRadius_(16);\n      view.setClipsToBounds_(true);\n    }\n  } catch (_) {}\n}\n\nfunction applyRadius(view, rule) {\n  try {\n    const b = boundsOf(view);\n    const val = Number(state[rule.key]) || 0;\n    const radius = rule.unit === 'percent' ? b[3] * val / 100 : val;\n    const layer = optional(view, 'layer');\n    if (layer && radius >= 0) {\n      layer.setCornerRadius_(radius);\n      view.setClipsToBounds_(true);\n    }\n  } catch (_) {}\n}\n\nfunction applyAvatarRing(view) {\n  try {\n    const b = boundsOf(view);\n    if (b[2] < 24 || b[2] > 96 || Math.abs(b[2] - b[3]) > 6) return;\n    const layer = optional(view, 'layer');\n    if (!layer) return;\n    const color = cls('UIColor').colorWithRed_green_blue_alpha_(1, 0.18, 0.47, 1);\n    layer.setBorderWidth_(2.5);\n    layer.setBorderColor_(optional(color, 'CGColor'));\n    layer.setCornerRadius_(b[2] / 2);\n    view.setClipsToBounds_(true);\n  } catch (_) {}\n}\n\nfunction applyTagColor(view, text) {\n  try {\n    if (!text || text.length > 90) return;\n    if (text.indexOf('@') === -1 && text.indexOf('#') === -1) return;\n    const color = cls('UIColor').colorWithRed_green_blue_alpha_(0.467, 0.773, 0.992, 1);\n    view.setTextColor_(color);\n  } catch (_) {}\n}\n\n// 发图自动勾选原图：标签附近找开关并打开\nfunction autoCheckOriginal(labelView) {\n  try {\n    let root = optional(labelView, 'superview');\n    for (let i = 0; i < 3 && root; i++) {\n      let found = null;\n      (function search(v, depth) {\n        if (found || depth > 4) return;\n        if (/Switch/.test(className(v))) { found = v; return; }\n        const subs = optional(v, 'subviews');\n        if (subs) for (const s of subs) search(s, depth + 1);\n      })(root, 0);\n      if (found) {\n        if (!optional(found, 'isOn')) found.setOn_animated_(true, false);\n        return;\n      }\n      root = optional(root, 'superview');\n    }\n  } catch (_) {}\n}\n\n// ---------- 侧边栏（底栏样式=侧边栏） ----------\nconst SIDE_TABS = [\n  { title: '首页', index: 0, hideKey: 'hideSideHome' },\n  { title: '朋友', index: 1, hideKey: 'hideSideFriends' },\n  { title: '拍摄', index: 2, hideKey: 'hideSideShoot' },\n  { title: '消息', index: 3, hideKey: 'hideSideMessages' },\n  { title: '我', index: 4, hideKey: 'hideSideAvatar' }\n];\n\nfunction sidebarSignature() {\n  return SIDE_TABS.map(t => state[t.hideKey] ? '0' : '1').join('') +\n    '|' + state.sideCapsuleWidth + '|' + state.sideCapsuleLength +\n    '|' + state.sideStickEdge;\n}\n\nfunction removeSidebar() {\n  if (sidebarView) {\n    try { sidebarView.removeFromSuperview(); } catch (_) {}\n    sidebarView = null;\n    sidebarBuiltFor = '';\n  }\n}\n\nfunction buildSidebar(win, screenW, screenH) {\n  removeSidebar();\n  const tabs = SIDE_TABS.filter(t =>\n    !(state.sideHideControls && state[t.hideKey]));\n  if (!tabs.length) return;\n  const width = Math.round(56 * (Number(state.sideCapsuleWidth) || 100) / 100);\n  const btnH = Math.round(46 * (Number(state.sideCapsuleLength) || 100) / 100);\n  const height = tabs.length * btnH + 14;\n  const x = screenW - width - (state.sideStickEdge ? 2 : 12);\n  const y = Math.round((screenH - height) / 2);\n  const capsule = cls('UIView').alloc().initWithFrame_([x, y, width, height]);\n  capsule.setTag_(TAG_SIDEBAR);\n  try {\n    const effect = cls('UIBlurEffect').effectWithStyle_(7);\n    const blur = cls('UIVisualEffectView').alloc().initWithEffect_(effect);\n    blur.setFrame_([0, 0, width, height]);\n    blur.setAutoresizingMask_(18);\n    blur.setUserInteractionEnabled_(false);\n    blur.setAlpha_(0.85);\n    capsule.addSubview_(blur);\n    const layer = optional(capsule, 'layer');\n    if (layer) layer.setCornerRadius_(width / 2);\n    capsule.setClipsToBounds_(true);\n  } catch (_) {}\n  tabs.forEach((tab, i) => {\n    try {\n      const btn = cls('UIButton').buttonWithType_(0);\n      btn.setFrame_([0, 7 + i * btnH, width, btnH]);\n      btn.setTitle_forState_(tab.title, 0);\n      btn.setTag_(TAG_BASE + 101 + tab.index);\n      const label = optional(btn, 'titleLabel');\n      if (label) label.setFont_(cls('UIFont').systemFontOfSize_(12));\n      const color = cls('UIColor').colorWithRed_green_blue_alpha_(0.1, 0.1, 0.1, 1);\n      btn.setTitleColor_forState_(color, 0);\n      btn.addTarget_action_forControlEvents_(btn, 'hash', 64);\n      capsule.addSubview_(btn);\n    } catch (_) {}\n  });\n  win.addSubview_(capsule);\n  sidebarView = capsule;\n  sidebarBuiltFor = sidebarSignature();\n  sidebarLastTouch = Date.now();\n}\n\nfunction maintainSidebar(win, screenW, screenH) {\n  const wantSidebar = enabled && Number(state.tabBarStyle) === 1;\n  if (!wantSidebar) { removeSidebar(); return; }\n  if (!sidebarView || sidebarBuiltFor !== sidebarSignature() ||\n      !optional(sidebarView, 'superview')) {\n    buildSidebar(win, screenW, screenH);\n    return;\n  }\n  // 贴边自动收缩：超时后半透明，点按恢复\n  const shrinkSec = Number(state.sideAutoShrinkSeconds) || 0;\n  if (shrinkSec > 0 && sidebarView) {\n    const idle = (Date.now() - sidebarLastTouch) / 1000;\n    try { sidebarView.setAlpha_(idle > shrinkSec ? 0.35 : 1); } catch (_) {}\n  }\n}\n\nfunction selectTab(index) {\n  try {\n    const win = keyWindow();\n    const root = win && optional(win, 'rootViewController');\n    const candidates = [root];\n    if (root) {\n      candidates.push(optional(root, 'selectedViewController'));\n      const children = optional(root, 'childViewControllers');\n      if (children) for (const c of children) candidates.push(c);\n    }\n    for (const vc of candidates) {\n      if (vc && /TabBar/.test(className(vc)) &&\n          optional(vc, 'respondsToSelector_') !== null) {\n        try { vc.setSelectedIndex_(index); return; } catch (_) {}\n      }\n    }\n    // 兜底：直接对根控制器调用\n    if (root) root.setSelectedIndex_(index);\n  } catch (e) { log(TAG + ' selectTab error: ' + e); }\n}\n\nhook('UIControl', 'sendAction:to:forEvent:', (self, orig, action, target, event) => {\n  let tag = 0;\n  try { tag = Number(self.tag()); } catch (_) {}\n  if (tag >= TAG_BASE + 101 && tag <= TAG_BASE + 105) {\n    sidebarLastTouch = Date.now();\n    if (sidebarView) { try { sidebarView.setAlpha_(1); } catch (_) {} }\n    selectTab(tag - (TAG_BASE + 101));\n    return;\n  }\n  if (tag >= TAG_BASE + 300 && tag <= TAG_BASE + 310) {\n    passGuardTap(tag - (TAG_BASE + 300));\n    return;\n  }\n  orig(action, target, event);\n});\n\n// ---------- 冷启动清理缓存 ----------\nfunction cleanCacheOnce() {\n  if (cacheCleaned || !state.coldStartCleanCache) return;\n  cacheCleaned = true;\n  try {\n    const fm = cls('NSFileManager').defaultManager();\n    const home = String(cls('NSProcessInfo').processInfo().environment().objectForKey_('HOME') || '');\n    if (!home) return;\n    const caches = home + '/Library/Caches';\n    const items = fm.contentsOfDirectoryAtPath_error_(caches, null);\n    if (!items) return;\n    let removed = 0;\n    for (const name of items) {\n      try {\n        if (fm.removeItemAtPath_error_(caches + '/' + String(name), null)) removed++;\n      } catch (_) {}\n    }\n    log(TAG + ' cache cleaned items=' + removed);\n  } catch (e) { log(TAG + ' cache clean error: ' + e); }\n}\n\n// ---------- 主扫描 ----------\nfunction sweep() {\n  if (!enabled) return;\n  const win = keyWindow();\n  if (!win) return;\n  const wb = boundsOf(win);\n  const screenW = wb[2] || 390;\n  const screenH = wb[3] || 844;\n  const activeHide = HIDE_RULES.filter(r => state[r.key]);\n  const activeClassHide = CLASS_HIDE_RULES.filter(r => state[r.key]);\n  const activeGlass = GLASS_RULES.filter(r => Number(state[r.key]) > 0);\n  const wantDiscovery = !!state.discoveryLog &&\n    (Date.now() - lastDiscoveryAt > 12000);\n  const discoveryLines = [];\n  let budget = 6000;\n  sweepCount++;\n\n  maintainSidebar(win, screenW, screenH);\n\n  function walk(view, depth) {\n    if (budget-- <= 0 || depth > 45) return;\n    if (view === sidebarView) return;\n    const name = className(view);\n    const isHidden = !!optional(view, 'isHidden');\n    const b = boundsOf(view);\n\n    if (!isHidden) {\n      if (/TabBar/.test(name) && depth > 0) {\n        const hide = Number(state.tabBarStyle) === 1 || !!state.hideTabBar;\n        try { view.setHidden_(hide); } catch (_) {}\n        if (hide) return;\n      }\n      if (state.progressAlwaysShow && /Progress/.test(name)) {\n        try { view.setAlpha_(1); } catch (_) {}\n      }\n      for (const rule of activeClassHide) {\n        if (rule.pattern.test(name) && b[2] < 60 && b[3] < 60) {\n          try { view.setHidden_(true); recordHidden(rule.key, view); } catch (_) {}\n          return;\n        }\n      }\n      for (const rule of activeGlass) {\n        if (rule.pattern.test(name) && b[3] >= rule.minH && b[2] > 160) {\n          const mode = typeof state[rule.key] === 'boolean'\n            ? (rule.mode || 2) : Number(state[rule.key]);\n          applyGlass(view, mode);\n        }\n      }\n      for (const rule of RADIUS_RULES) {\n        if (rule.pattern.test(name) && b[3] >= rule.minH && b[2] > 160) {\n          applyRadius(view, rule);\n        }\n      }\n      if (state.insAvatarRing && /Avatar/.test(name)) applyAvatarRing(view);\n\n      const t = viewText(view, name);\n      if (t.text || t.a11y) {\n        // DTempleSu 播放过滤：广告/直播卡片整卡隐藏\n        if ((state.playbackFilterAds || state.playbackFilterLive) && t.text &&\n            t.text.length <= 8) {\n          const isAd = state.playbackFilterAds &&\n            (t.text === '广告' || t.text.indexOf('广告·') === 0);\n          const isLive = state.playbackFilterLive &&\n            (t.text === '直播中' || t.text === '正在直播' ||\n             t.text === '点击进入直播间');\n          if (isAd || isLive) {\n            let card = view;\n            for (let i = 0; i < 8; i++) {\n              const parent = optional(card, 'superview');\n              if (!parent) break;\n              const pb = boundsOf(parent);\n              if (pb[2] > screenW * 0.8 && pb[3] >= 200 && pb[3] <= 1000) {\n                card = parent;\n                break;\n              }\n              card = parent;\n            }\n            const cb = boundsOf(card);\n            if (cb[2] > screenW * 0.8 && cb[3] >= 200 && cb[3] <= 1000) {\n              try {\n                card.setHidden_(true);\n                recordHidden(isAd ? 'playbackFilterAds' : 'playbackFilterLive', card);\n              } catch (_) {}\n              return;\n            }\n          }\n        }\n        if (state.appearanceColor && state.tagColor && /Label/.test(name)) {\n          applyTagColor(view, t.text);\n        }\n        if (state.sendOriginalImage && t.text && t.text.indexOf('原图') !== -1) {\n          autoCheckOriginal(view);\n        }\n        for (const rule of activeHide) {\n          if (!matchRule(rule, t.text, t.a11y)) continue;\n          const target = hideTarget(view, screenW, screenH);\n          const tb = boundsOf(target);\n          if (rule.smallOnly && (tb[2] > 110 || tb[3] > 110)) continue;\n          if (tb[3] > screenH * 0.5) continue;\n          try {\n            target.setHidden_(true);\n            recordHidden(rule.key, target);\n          } catch (_) {}\n          return;\n        }\n      }\n      if (wantDiscovery && discoveryLines.length < 160) {\n        const interesting = t.text || t.a11y ||\n          /Progress|TabBar|Comment|Live|Aweme|Feed|Player|Avatar|Share|Chat/.test(name);\n        if (interesting) {\n          discoveryLines.push(\n            '  '.repeat(Math.min(depth, 12)) + name +\n            ' [' + Math.round(b[2]) + 'x' + Math.round(b[3]) + ']' +\n            (t.text ? ' text=\"' + t.text.slice(0, 40) + '\"' : '') +\n            (t.a11y ? ' a11y=\"' + t.a11y.slice(0, 40) + '\"' : '')\n          );\n        }\n      }\n    } else if (state.progressAlwaysShow && /Progress/.test(name) && depth > 1 &&\n               Number(state.progressDisplay) === 0) {\n      try { view.setHidden_(false); view.setAlpha_(1); } catch (_) {}\n    }\n\n    if (isHidden) return;\n    let subs = null;\n    try { subs = view.subviews(); } catch (_) { subs = null; }\n    if (!subs) return;\n    for (const sub of subs) walk(sub, depth + 1);\n  }\n\n  try { walk(win, 0); } catch (e) { log(TAG + ' sweep error: ' + e); }\n\n  if (wantDiscovery && discoveryLines.length) {\n    lastDiscoveryAt = Date.now();\n    log(TAG + ' discovery sweep#' + sweepCount + ' lines=' + discoveryLines.length);\n    for (let i = 0; i < discoveryLines.length; i += 40) {\n      log(TAG + ' discovery:\\n' + discoveryLines.slice(i, i + 40).join('\\n'));\n    }\n  }\n}\n\nfunction loop() {\n  try { sweep(); } catch (e) { log(TAG + ' loop error: ' + e); }\n  after(state.sweepSeconds, loop);\n}\n\nreadPrefs();\nafter(0.8, () => { cleanCacheOnce(); loop(); passGuardLoop(); });\n\nonPrefs(() => {\n  const before = Object.assign({}, state);\n  readPrefs();\n  for (const rule of HIDE_RULES.concat(CLASS_HIDE_RULES)) {\n    if (before[rule.key] && !state[rule.key]) restoreRule(rule.key);\n  }\n  if (Number(before.tabBarStyle) !== Number(state.tabBarStyle)) removeSidebar();\n  if (state.discoveryLog && !before.discoveryLog) lastDiscoveryAt = 0;\n  after(0.2, sweep);\n});\n\nonSwitch(on => {\n  enabled = !!on;\n  if (!enabled) restoreAll();\n  else after(0.2, sweep);\n});\n\n// ---------- DYPassGuard 密码锁（解析加入） ----------\nlet lockOverlay = null;\nlet blurCover = null;\nlet pinEntered = '';\nlet pinDotsLabel = null;\nlet pinTitleLabel = null;\nlet lastAppState = 0;\nlet lockArmed = true;\n\nfunction pinString() {\n  const pin = Math.round(Number(state.passGuardPin) || 0);\n  return pin > 0 ? String(pin).padStart(4, '0') : '';\n}\n\nfunction passGuardActive() {\n  return enabled && !!state.passGuardEnabled && pinString().length === 4;\n}\n\nfunction makeCover(win, withPad) {\n  const wb = boundsOf(win);\n  const cover = cls('UIView').alloc().initWithFrame_([0, 0, wb[2], wb[3]]);\n  cover.setTag_(TAG_BASE + (withPad ? 320 : 321));\n  try {\n    const effect = cls('UIBlurEffect').effectWithStyle_(9);\n    const blur = cls('UIVisualEffectView').alloc().initWithEffect_(effect);\n    blur.setFrame_([0, 0, wb[2], wb[3]]);\n    blur.setAutoresizingMask_(18);\n    cover.addSubview_(blur);\n  } catch (_) {}\n  if (withPad) {\n    const title = cls('UILabel').alloc().initWithFrame_([0, wb[3] * 0.2, wb[2], 30]);\n    title.setText_('输入密码');\n    title.setTextAlignment_(1);\n    title.setFont_(cls('UIFont').boldSystemFontOfSize_(20));\n    cover.addSubview_(title);\n    pinTitleLabel = title;\n    const dots = cls('UILabel').alloc().initWithFrame_([0, wb[3] * 0.2 + 44, wb[2], 30]);\n    dots.setText_('○ ○ ○ ○');\n    dots.setTextAlignment_(1);\n    dots.setFont_(cls('UIFont').systemFontOfSize_(22));\n    cover.addSubview_(dots);\n    pinDotsLabel = dots;\n    const keys = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', '删除'];\n    const size = 72, gap = 18;\n    const startX = (wb[2] - (size * 3 + gap * 2)) / 2;\n    const startY = wb[3] * 0.38;\n    keys.forEach((k, i) => {\n      if (!k) return;\n      try {\n        const btn = cls('UIButton').buttonWithType_(0);\n        btn.setFrame_([startX + (i % 3) * (size + gap),\n                       startY + Math.floor(i / 3) * (size + gap), size, size]);\n        btn.setTitle_forState_(k, 0);\n        btn.setTag_(TAG_BASE + 300 + (k === '删除' ? 10 : Number(k)));\n        const label = optional(btn, 'titleLabel');\n        if (label) label.setFont_(cls('UIFont').systemFontOfSize_(k === '删除' ? 16 : 28));\n        const layer = optional(btn, 'layer');\n        if (layer) {\n          layer.setCornerRadius_(size / 2);\n          layer.setBorderWidth_(1);\n          const c = cls('UIColor').colorWithRed_green_blue_alpha_(0.6, 0.6, 0.6, 0.6);\n          layer.setBorderColor_(optional(c, 'CGColor'));\n        }\n        btn.addTarget_action_forControlEvents_(btn, 'hash', 64);\n        cover.addSubview_(btn);\n      } catch (_) {}\n    });\n  }\n  win.addSubview_(cover);\n  return cover;\n}\n\nfunction showLock() {\n  if (lockOverlay || !passGuardActive()) return;\n  const win = keyWindow();\n  if (!win) return;\n  pinEntered = '';\n  lockOverlay = makeCover(win, true);\n  log(TAG + ' passguard locked');\n}\n\nfunction hideLock() {\n  if (lockOverlay) {\n    try { lockOverlay.removeFromSuperview(); } catch (_) {}\n    lockOverlay = null;\n  }\n  pinEntered = '';\n}\n\nfunction passGuardTap(digit) {\n  if (!lockOverlay) return;\n  if (digit === 10) pinEntered = pinEntered.slice(0, -1);\n  else if (pinEntered.length < 4) pinEntered += String(digit);\n  if (pinDotsLabel) {\n    try {\n      pinDotsLabel.setText_(\n        '● '.repeat(pinEntered.length) + '○ '.repeat(4 - pinEntered.length));\n    } catch (_) {}\n  }\n  if (pinEntered.length === 4) {\n    if (pinEntered === pinString()) {\n      hideLock();\n      lockArmed = false;\n      log(TAG + ' passguard unlocked');\n    } else {\n      pinEntered = '';\n      if (pinTitleLabel) { try { pinTitleLabel.setText_('密码错误，再试一次'); } catch (_) {} }\n      if (pinDotsLabel) { try { pinDotsLabel.setText_('○ ○ ○ ○'); } catch (_) {} }\n    }\n  }\n}\n\nfunction passGuardLoop() {\n  try {\n    const app = cls('UIApplication').sharedApplication();\n    const appState = Number(optional(app, 'applicationState') || 0);\n    const win = keyWindow();\n    if (passGuardActive() && win) {\n      if (appState !== 0) {\n        // 后台/非活跃：模糊遮罩，回来要重新解锁\n        if (state.passGuardBlurCover && !blurCover) {\n          blurCover = makeCover(win, false);\n        }\n        if (state.passGuardOnForeground) lockArmed = true;\n      } else {\n        if (blurCover) {\n          try { blurCover.removeFromSuperview(); } catch (_) {}\n          blurCover = null;\n        }\n        if (lockArmed) showLock();\n      }\n    } else {\n      hideLock();\n      if (blurCover) {\n        try { blurCover.removeFromSuperview(); } catch (_) {}\n        blurCover = null;\n      }\n    }\n    lastAppState = appState;\n  } catch (e) { log(TAG + ' passguard error: ' + e); }\n  after(0.5, passGuardLoop);\n}\n\nlog(TAG + ' v' + VERSION + ' loaded');\n"
   }
  ]
 }
