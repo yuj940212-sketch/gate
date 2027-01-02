@@ -1,6 +1,6 @@
 {
  "name": "数学不学家已添加",
- "description": "只含已添加的外置插件：Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、Volt Capsule 电量信号胶囊。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
+ "description": "只含已添加的外置插件：Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、Volt Capsule 电量信号胶囊、灵动岛通知挂起 IslandHang。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
  "packages": [
   {
    "id": "com.yangjiii.island",
@@ -124,6 +124,16 @@
    "sha256": "78b1e8982915d00b4c2d1cf90b99117d21b22a8f6b1ffb013ed8657f761f00e2",
    "only": "bar",
    "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.png"
+  },
+  {
+   "id": "com.math.islandhang",
+   "name": "灵动岛通知挂起 · IslandHang",
+   "version": "0.1.0",
+   "author": "数学不学家",
+   "section": "02 锁屏与通知",
+   "description": "未读通知收拢到灵动岛常驻挂起：左侧最新 App 图标、右侧未读总数，点击展开液态玻璃面板，未读按会话分组、每行 × 删除、底部清空，验证码一键复制，智能分级提醒（微信/QQ/短信自动展开）。v0.1 只收启用后到达的通知，× 只清本插件列表不同步通知中心。与 Lagoon Plus、Notisland、Volt Capsule 同类，勿同时启用。\n关键词：灵动岛 通知 未读 挂起 islandhang",
+   "file": "https://raw.githubusercontent.com/yuj940212-sketch/gate/main/jinsb/islandhang/packages/com.math.islandhang-0.1.0.json",
+   "sha256": "9e8792280e91724c7d65b0e0e1b727a259112f78394adbb450f2508044c0fb54"
   }
  ]
 }
