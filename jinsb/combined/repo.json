@@ -1,6 +1,6 @@
 {
  "name": "数学不学家已添加",
- "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
+ "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、Volt Capsule 电量信号胶囊。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
  "packages": [
   {
    "id": "com.lober26.duobar.capsule",
@@ -190,6 +190,18 @@
    "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.nodim.jinsb-1.4.json",
    "sha256": "b2fc2b9326f9b509717c826ed75dc451ea51776df3e90f0e87704b4371b8e823",
    "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.nodim.jinsb.png"
+  },
+  {
+   "id": "io.github.strezzy.voltcapsule",
+   "name": "状态栏胶囊 · 电量信号胶囊 · Volt Capsule",
+   "version": "0.1.13-zh1",
+   "author": "Strezzy · 007over汉化",
+   "description": "把电量、Wi-Fi 和蜂窝信号合进一个状态栏胶囊：8 种主题（含玻璃水族箱、卡通水族箱三款动画鱼缸、Weeb 六个角色）、8 种配色，水面可随手机倾斜；可调大小、位置与电量数字显示。\n更新：8 种主题（含玻璃水族箱），水面可随倾斜。\n关键词：状态栏 胶囊 电量 信号 voltcapsule 水族箱",
+   "section": "01 状态栏与灵动岛",
+   "file": "https://raw.githubusercontent.com/007over/jinsb-zh/main/packages/io.github.strezzy.voltcapsule-0.1.13-zh1.json?v=78b1e898",
+   "sha256": "78b1e8982915d00b4c2d1cf90b99117d21b22a8f6b1ffb013ed8657f761f00e2",
+   "only": "bar",
+   "icon": "https://raw.githubusercontent.com/007over/jinsb-zh/main/icons/io.github.strezzy.voltcapsule.png"
   }
  ]
 }
