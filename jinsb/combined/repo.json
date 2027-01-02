@@ -1,6 +1,6 @@
 {
  "name": "数学不学家已添加",
- "description": "只含已添加的外置插件：Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗、Volt Capsule 电量信号胶囊、灵动岛通知挂起 IslandHang。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
+ "description": "只含已添加的外置插件：Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、Volt Capsule 电量信号胶囊、灵动岛通知挂起 IslandHang。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
  "packages": [
   {
    "id": "com.yangjiii.island",
@@ -67,51 +67,6 @@
    "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.chunqing.jinsb-1.0.json",
    "sha256": "1e3d44bc38342e80fd4bbfec7f6c4a65e5c35cc0ec93bdceb56a908f3a07b01c",
    "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.chunqing.jinsb.png"
-  },
-  {
-   "id": "cn.hidesn.jinsb",
-   "name": "隐藏序列号（关于本机）",
-   "version": "1.0",
-   "author": "jinsb 移植（原作 ichitaso / HideSerialNumber）",
-   "description": "在设置 App 的“通用 → 关于本机”中隐藏序列号，可填自己的代替文字；还可同时隐藏 Wi-Fi 地址、蓝牙地址、IMEI / MEID / ICCID / EID。",
-   "section": "Apps",
-   "app": "com.apple.Preferences",
-   "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.hidesn.jinsb-1.0.json",
-   "sha256": "bd4889b047a963dce3b246e4a6a26f30989ae3c2955d120199d25f74ddead9c9",
-   "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.hidesn.jinsb.png"
-  },
-  {
-   "id": "cn.llld.ldd",
-   "name": "灵动岛偏移",
-   "version": "1.2",
-   "author": "来了老弟",
-   "description": "调节灵动岛（SBSystemApertureWindow）的左右/上下偏移，以及大小（transform 的 a/d 值）。",
-   "section": "界面",
-   "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.llld.ldd-1.2.json",
-   "sha256": "98730c9a615bb8fd0621ce9ca1994e0ef81d824004396dfbb7fe296d4b303cd2",
-   "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.llld.ldd.png"
-  },
-  {
-   "id": "cn.metalhud.jinsb",
-   "name": "Metal HUD 显示",
-   "version": "1.0",
-   "author": "jinsb 移植",
-   "description": "给所有使用 Metal 渲染的游戏和 App 自动打开系统自带的 Metal 性能 HUD（FPS、帧间隔、GPU 时间），可随时关闭。",
-   "section": "性能",
-   "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.metalhud.jinsb-1.0.json",
-   "sha256": "e05c86650e7d0cca7f466b12d2b64a243f013a008b26fc6d640c3eebb80bb30f",
-   "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.metalhud.jinsb.png"
-  },
-  {
-   "id": "cn.nodim.jinsb",
-   "name": "取消锁屏压暗",
-   "version": "1.4",
-   "author": "jinsb 移植",
-   "description": "去掉或调弱 iOS 26 起锁屏出现通知时壁纸自动压暗变黑的效果，可拖动滑块调整压暗程度。",
-   "section": "界面",
-   "file": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/packages/cn.nodim.jinsb-1.4.json",
-   "sha256": "b2fc2b9326f9b509717c826ed75dc451ea51776df3e90f0e87704b4371b8e823",
-   "icon": "https://cdn.jsdelivr.net/gh/a2058668308-oss/jinsb-source@915fb3e4fd768be3f0d4c930bc5f3652763e87cb/icons/cn.nodim.jinsb.png"
   },
   {
    "id": "io.github.strezzy.voltcapsule",
