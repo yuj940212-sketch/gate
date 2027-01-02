@@ -1,0 +1,22 @@
+#!name=中国移动 · 全功能签到
+#!desc=签到/AI豆/豆苗/周三充值日/周末拓展/大转盘/灵犀/福利中心自动任务（单账号）。安装后打开中国移动 App → 我的 → 签到有礼 进签到页一次完成抓参。自动化可能触发运营商风控，请自行评估。
+#!category=中国移动
+#!arguments=sign:true,capture:true,wed:true,weekend:true,aiBeans:true,exchange:false,doumi:true,seckill:false,luck:true,lingxiCodeOn:true,lingxiOfficer:true,satGame:true,voucher:true,lingxiCode:
+#!arguments-desc=sign: 签到任务\ncapture: 抓参（抓完可关）\nwed: 周三充值日打卡/拼图/领券（周三 07:58 另有抢券定时）\nweekend: 周末拓展活动（游戏中心/追剧/掼蛋打卡与任务，周日抽奖）\naiBeans: AI豆任务\nexchange: AI豆兑换话费券（默认关）\ndoumi: AI豆苗养成记\nseckill: 限时秒杀抢券（默认关，场次以 App 下发为准）\nluck: 天天大转盘（福建站活动，非福建号大概率不可用）\nlingxiCodeOn: 灵犀口令抢券（周二/周四 09:50）\nlingxiCode: 当日灵犀口令（10086 公众号/微博当日发布，每次活动日需更新；留空则跳过）\nlingxiOfficer: 灵犀福利官（每日 08:10）\nsatGame: 周六游戏中心抽奖（周六 12:05）\nvoucher: 福利中心领券
+
+[Script]
+CMCC-Main = type=cron,cronexp="5 8 * * *",wake-system=true,timeout=600,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=main&sign={{{sign}}}&wed={{{wed}}}&weekend={{{weekend}}}&aiBeans={{{aiBeans}}}&exchange={{{exchange}}}&doumi={{{doumi}}}&seckill={{{seckill}}}&luck={{{luck}}}&voucher={{{voucher}}}"
+CMCC-LingxiOfficer = type=cron,cronexp="10 8 * * *",wake-system=true,timeout=300,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=lingxiOfficer&lingxiOfficer={{{lingxiOfficer}}}"
+CMCC-LingxiCode = type=cron,cronexp="50 9 * * *",wake-system=true,timeout=300,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=lingxiCode&lingxiCodeOn={{{lingxiCodeOn}}}&lingxiCode={{{lingxiCode}}}"
+CMCC-SatLottery = type=cron,cronexp="5 12 * * 6",wake-system=true,timeout=600,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=satLottery&satGame={{{satGame}}}"
+CMCC-SunLottery = type=cron,cronexp="59 9 * * 0",wake-system=true,timeout=600,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=sunLottery&weekend={{{weekend}}}"
+CMCC-WedSeckill = type=cron,cronexp="58 7 * * 3",wake-system=true,timeout=600,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="task=wedSeckill&wed={{{wed}}}"
+CMCC-Capture-TokenReq = type=http-request,pattern="^https://wx\.10086\.cn/qwhdsso/appTokenLogin",requires-body=true,max-size=-1,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+CMCC-Capture-TokenRes = type=http-response,pattern="^https://wx\.10086\.cn/qwhdsso/appTokenLogin",requires-body=true,max-size=-1,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+CMCC-Capture-AutoReq = type=http-request,pattern="^https://client\.app\.coc\.10086\.cn/biz-orange/LN/.+autoLogin",requires-body=true,max-size=-1,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+CMCC-Capture-AutoRes = type=http-response,pattern="^https://client\.app\.coc\.10086\.cn/biz-orange/LN/.+autoLogin",requires-body=true,max-size=-1,full-header-mode=true,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+CMCC-Capture-Mark = type=http-request,pattern="^https://wx\.10086\.cn/qwhdhub/api/mark/",requires-body=false,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+CMCC-Capture-Fj = type=http-request,pattern="^https://wap\.fj\.10086\.cn/",requires-body=false,timeout=30,script-path=https://raw.githubusercontent.com/yuj940212-sketch/gate/main/cmcc/cmcc-full.js,argument="capture={{{capture}}}"
+
+[MITM]
+hostname = %APPEND% wx.10086.cn, client.app.coc.10086.cn, wap.fj.10086.cn
