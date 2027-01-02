@@ -1,6 +1,6 @@
 {
  "name": "数学不学家已添加",
- "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、WCRefine Lite、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
+ "description": "只含已添加的外置插件：DuoBar Capsule、Notisland、GlassIsland、PullOver Pro、FaceSkip、灵动岛通知增强 Lagoon Plus、微信消息防撤回、隐藏序列号、灵动岛偏移、Metal HUD 显示、取消锁屏压暗。内置插件 2nd、MilkyWay、NetHUD 在 jinsb 内直接开启。",
  "packages": [
   {
    "id": "com.lober26.duobar.capsule",
@@ -122,17 +122,6 @@
    "section": "Lock Screen",
    "file": "https://jond-ie.github.io/jinsb-repo/packages/com.johndie.faceskip-1.0.0.json",
    "icon": "https://jond-ie.github.io/jinsb-repo/icons/com.johndie.faceskip.png"
-  },
-  {
-   "id": "com.qimiao.wcrefine.lite",
-   "name": "WCRefine Lite",
-   "version": "0.2.3",
-   "author": "君临 / WCRefine",
-   "description": "WCRefine 轻量版（jinsb 适配）：自动注册进 WCPluginsMgr 插件收纳，同时提供微信「设置」页入口与原生开关/滑块 UI，支持防撤回、朋友圈/小程序/视频号去广告、头像圆角。",
-   "section": "Apps",
-   "app": "com.tencent.xin",
-   "file": "https://raw.githubusercontent.com/yuj940212-sketch/gate/main/jinsb/wcrefine/packages/com.qimiao.wcrefine.lite-0.2.3.json",
-   "sha256": "c1280ea42af8aeef0f4f0e8dd66563142efb7bdf00cd1df6681b7da0432645c2"
   },
   {
    "id": "com.y03110619.lagoonplus",
